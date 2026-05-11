@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <empleado>
+        <nombre>Juan</nombre>
+        <apellidos>Pérez Armendaris</apellidos>
+        <departamento>TI e infraestructura</departamento>
+    </empleado>
+    <empleado>
+        <nombre>María</nombre>
+        <apellidos>González López</apellidos>
+        <departamento>Recursos Humanos</departamento>
+    </empleado>
+</empleados>

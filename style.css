@@ -1,0 +1,73 @@
+body {
+    background-color: #2c2c2c; 
+    color: #333;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+#toggleEstilos {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#carta-container {
+    background-color: #ffffff;
+    width: 600px;
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    margin: 0 auto;
+}
+
+#logo {
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+#nombreEmpresa {
+    color: #b89b5e; 
+    text-align: center;
+    border-bottom: 2px solid #b89b5e;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+#fecha {
+    color: #b89b5e;
+    font-weight: bold;
+}
+
+#departamento {
+    color: #b89b5e;
+    font-weight: bold;
+}
+
+.mensaje-container {
+    border-left: 3px solid #b89b5e;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+
+#cargoEmisor {
+    color: #b89b5e;
+}
+
+.controles button {
+    background-color: #b89b5e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.controles button:hover {
+    background-color: #967d49;
+}

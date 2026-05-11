@@ -1,0 +1,13 @@
+{
+  "empresa": "[Nombre de la Empresa]",
+  "fecha": "YYYY-MM-DD",
+  "empleado": {
+    "nombre": "[Nombre del Empleado]",
+    "departamento": "[Nombre del Departamento]"
+  },
+  "mensajeBienvenida": "[Mensaje de Bienvenida]",
+  "emisor": {
+    "nombre": "[Nombre del Emisor]",
+    "cargo": "[Cargo del Emisor]"
+  }
+}

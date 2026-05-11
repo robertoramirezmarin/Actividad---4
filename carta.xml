@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cartaBienvenida>
+    <empresa>[Nombre de la Empresa]</empresa>
+    <fecha>YYYY-MM-DD</fecha>
+    <empleado>
+        <nombre>[Nombre del Empleado Nuevo]</nombre>
+        <departamento>[Nombre del Departamento]</departamento>
+    </empleado>
+    <mensajeBienvenida>[Bienvenida]</mensajeBienvenida>
+    <emisor>
+        <nombre>[Nombre del Emisor]</nombre>
+        <cargo>[Cargo del Emisor]</cargo>
+    </emisor>
+</cartaBienvenida>
